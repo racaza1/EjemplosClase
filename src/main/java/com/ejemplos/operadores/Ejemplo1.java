@@ -2,7 +2,7 @@ package com.ejemplos.operadores;
 
 
 public class Ejemplo1 {
-  public static void  ejecutar (){
+  public void  ejecutar (){
     // declaro dos Variables
     int num1=5;
     int num2= 4;
